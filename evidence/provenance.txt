@@ -1,0 +1,8 @@
+2026-12-24, Linux x86_64, Java 21.0.13.1; Python 3.12; NumPy 2.3.5, h5py 3.16.0, tifffile 2026.12.12.
+Bio-Formats release 9.0.0 JAR SHA-256:
+330db98c88671e65e11bfd01ce1743a8e47fb1ebf49e3227d77515a71a1b790d
+URL: https://repo.maven.apache.org/maven2/org/openmicroscopy/bioformats_package/9.0.0/bioformats_package-9.0.0.jar
+Public issue: https://github.com/ome/bioformats/issues/4541
+Public issue sample at https://zenodo.org/records/25237966 was not retrieved; server returned HTTP 403 on access to record API. The fixture is original synthetic BDV XML/HDF5, not the reporter's dataset.
+Reproduction executed twice; the two JSON reports were byte-identical. Unit test suite passed 20/20.
+Windows native execution and GitHub Actions runs are not verified.

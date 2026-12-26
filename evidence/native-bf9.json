@@ -1,0 +1,315 @@
+{
+  "reference": {
+    "status": "match",
+    "views": [
+      {
+        "tile": 0,
+        "source_channel": 0,
+        "tiff_channel_index": 0,
+        "setup": 0,
+        "shape_zyx": [
+          2,
+          6,
+          8
+        ],
+        "source_sha256": "be20e492b6d2d2b877e54518c309ae985e6f8fa3486814c44bb4e74630737f24",
+        "export_sha256": "be20e492b6d2d2b877e54518c309ae985e6f8fa3486814c44bb4e74630737f24",
+        "different_voxels": 0,
+        "total_voxels": 96
+      },
+      {
+        "tile": 0,
+        "source_channel": 1,
+        "tiff_channel_index": 1,
+        "setup": 1,
+        "shape_zyx": [
+          2,
+          6,
+          8
+        ],
+        "source_sha256": "6baf0726f8116eaf0e24038943ba2610e653f86549b038e5e5da1b0691af453b",
+        "export_sha256": "6baf0726f8116eaf0e24038943ba2610e653f86549b038e5e5da1b0691af453b",
+        "different_voxels": 0,
+        "total_voxels": 96
+      },
+      {
+        "tile": 1,
+        "source_channel": 0,
+        "tiff_channel_index": 0,
+        "setup": 2,
+        "shape_zyx": [
+          2,
+          6,
+          8
+        ],
+        "source_sha256": "2225517fcea26a12979e386f3e0b89076df4272e65c5dba9f8acc3e3a5818d11",
+        "export_sha256": "2225517fcea26a12979e386f3e0b89076df4272e65c5dba9f8acc3e3a5818d11",
+        "different_voxels": 0,
+        "total_voxels": 96
+      },
+      {
+        "tile": 1,
+        "source_channel": 1,
+        "tiff_channel_index": 1,
+        "setup": 3,
+        "shape_zyx": [
+          2,
+          6,
+          8
+        ],
+        "source_sha256": "57164f3733bd234cf4dc4c7cfd795276c10acabef1da4e17d17ba77693bec651",
+        "export_sha256": "57164f3733bd234cf4dc4c7cfd795276c10acabef1da4e17d17ba77693bec651",
+        "different_voxels": 0,
+        "total_voxels": 96
+      },
+      {
+        "tile": 2,
+        "source_channel": 0,
+        "tiff_channel_index": 0,
+        "setup": 4,
+        "shape_zyx": [
+          2,
+          6,
+          8
+        ],
+        "source_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+        "export_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+        "different_voxels": 0,
+        "total_voxels": 96
+      },
+      {
+        "tile": 2,
+        "source_channel": 1,
+        "tiff_channel_index": 1,
+        "setup": 5,
+        "shape_zyx": [
+          2,
+          6,
+          8
+        ],
+        "source_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+        "export_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+        "different_voxels": 0,
+        "total_voxels": 96
+      }
+    ],
+    "matched_views": 6,
+    "total_views": 6
+  },
+  "bioformats_version": "9.0.0",
+  "jar_sha256": "330db98c88671e65e11bfd01ce1743a8e47fb1ebf49e3227d77515a71a1b790d",
+  "native": {
+    "tile": {
+      "converter_exits": [
+        0,
+        0,
+        0
+      ],
+      "audit_exit": 1,
+      "expected_reproduced": true,
+      "report": {
+        "status": "mismatch",
+        "views": [
+          {
+            "tile": 0,
+            "source_channel": 0,
+            "tiff_channel_index": 0,
+            "setup": 0,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "be20e492b6d2d2b877e54518c309ae985e6f8fa3486814c44bb4e74630737f24",
+            "export_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 0,
+            "source_channel": 1,
+            "tiff_channel_index": 1,
+            "setup": 1,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "6baf0726f8116eaf0e24038943ba2610e653f86549b038e5e5da1b0691af453b",
+            "export_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 1,
+            "source_channel": 0,
+            "tiff_channel_index": 0,
+            "setup": 2,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "2225517fcea26a12979e386f3e0b89076df4272e65c5dba9f8acc3e3a5818d11",
+            "export_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 1,
+            "source_channel": 1,
+            "tiff_channel_index": 1,
+            "setup": 3,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "57164f3733bd234cf4dc4c7cfd795276c10acabef1da4e17d17ba77693bec651",
+            "export_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 2,
+            "source_channel": 0,
+            "tiff_channel_index": 0,
+            "setup": 4,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "export_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "different_voxels": 0,
+            "total_voxels": 96
+          },
+          {
+            "tile": 2,
+            "source_channel": 1,
+            "tiff_channel_index": 1,
+            "setup": 5,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "export_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "different_voxels": 0,
+            "total_voxels": 96
+          }
+        ],
+        "matched_views": 2,
+        "total_views": 6
+      }
+    },
+    "channel": {
+      "converter_exits": [
+        0,
+        0,
+        0
+      ],
+      "audit_exit": 1,
+      "expected_reproduced": true,
+      "report": {
+        "status": "mismatch",
+        "views": [
+          {
+            "tile": 0,
+            "source_channel": 0,
+            "tiff_channel_index": 0,
+            "setup": 0,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "be20e492b6d2d2b877e54518c309ae985e6f8fa3486814c44bb4e74630737f24",
+            "export_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 0,
+            "source_channel": 1,
+            "tiff_channel_index": 1,
+            "setup": 3,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "6baf0726f8116eaf0e24038943ba2610e653f86549b038e5e5da1b0691af453b",
+            "export_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 1,
+            "source_channel": 0,
+            "tiff_channel_index": 0,
+            "setup": 1,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "2225517fcea26a12979e386f3e0b89076df4272e65c5dba9f8acc3e3a5818d11",
+            "export_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 1,
+            "source_channel": 1,
+            "tiff_channel_index": 1,
+            "setup": 4,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "57164f3733bd234cf4dc4c7cfd795276c10acabef1da4e17d17ba77693bec651",
+            "export_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "different_voxels": 96,
+            "total_voxels": 96
+          },
+          {
+            "tile": 2,
+            "source_channel": 0,
+            "tiff_channel_index": 0,
+            "setup": 2,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "export_sha256": "ef1192daea917198acba577206c315839b502959b32b7cd9a058bb8e08b6889b",
+            "different_voxels": 0,
+            "total_voxels": 96
+          },
+          {
+            "tile": 2,
+            "source_channel": 1,
+            "tiff_channel_index": 1,
+            "setup": 5,
+            "shape_zyx": [
+              2,
+              6,
+              8
+            ],
+            "source_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "export_sha256": "e72e88ccbed4f2fb220c3f08110f46988fb54793022caec2bf3547635edcbdc5",
+            "different_voxels": 0,
+            "total_voxels": 96
+          }
+        ],
+        "matched_views": 2,
+        "total_views": 6
+      }
+    }
+  }
+}

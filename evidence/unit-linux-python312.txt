@@ -1,0 +1,25 @@
+test_channel_major_order (test_audit.AuditTests.test_channel_major_order) ... ok
+test_doctype_rejected (test_audit.AuditTests.test_doctype_rejected) ... ok
+test_duplicate_json_key (test_audit.AuditTests.test_duplicate_json_key) ... ok
+test_duplicate_path (test_audit.AuditTests.test_duplicate_path) ... ok
+test_duplicate_setup (test_audit.AuditTests.test_duplicate_setup) ... ok
+test_explicit_channel_order (test_audit.AuditTests.test_explicit_channel_order) ... ok
+test_external_hdf_link (test_audit.AuditTests.test_external_hdf_link) ... ok
+test_identical_source_views_legitimate (test_audit.AuditTests.test_identical_source_views_legitimate) ... ok
+test_incomplete_grid (test_audit.AuditTests.test_incomplete_grid) ... ok
+test_little_endian_canonical (test_audit.AuditTests.test_little_endian_canonical) ... ok
+test_match (test_audit.AuditTests.test_match) ... ok
+test_missing_channel (test_audit.AuditTests.test_missing_channel) ... ok
+test_missing_tile (test_audit.AuditTests.test_missing_tile) ... ok
+test_pixel_difference (test_audit.AuditTests.test_pixel_difference) ... ok
+test_repeated_last_tile (test_audit.AuditTests.test_repeated_last_tile) ... ok
+test_shape_mismatch (test_audit.AuditTests.test_shape_mismatch) ... ok
+test_swapped_channels (test_audit.AuditTests.test_swapped_channels) ... ok
+test_unsupported_type (test_audit.AuditTests.test_unsupported_type) ... ok
+test_wrong_dimensions (test_audit.AuditTests.test_wrong_dimensions) ... ok
+test_wrong_time (test_audit.AuditTests.test_wrong_time) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 26.182s
+
+OK
