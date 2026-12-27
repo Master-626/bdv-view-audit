@@ -2,6 +2,12 @@
 
 **A microscopy image conversion can finish successfully, yet output the wrong tile.** This read-only checker compares explicitly mapped OME-TIFF exports to their original BigDataViewer HDF5 full-resolution voxel arrays. It checks voxel values rather than dimensions, image appearance, or file counts. It does not modify source or output files.
 
+## Demo
+
+![BDV View Audit demo](docs/demo.gif)
+
+*30-second visual reconstruction from the saved evidence in this repository, not a live screen recording.*
+
 ## Demonstrated problem
 
 [Bio-Formats issue #4541](https://github.com/ome/bioformats/issues/4541), reported December 16, 2026, describes duplicate tiles across series in version 9.0.0. We independently generated a tiny BDV XML/HDF5 fixture with 3 tiles, 2 channels per tile and 2 Z planes, each with different known uint16 voxel values. Bio-Formats 9.0.0 successfully exported all 3 series but returned tile 2 for each of the three. We observed this both for tile-major and channel-major setup enumeration with `-noflat`. 4/6 expected views differed (384/576 voxels), while independent correct OME-TIFF exports matched 6/6 views. See `evidence/native-bf9.json`.
